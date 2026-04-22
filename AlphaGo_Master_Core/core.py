@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def alphago_mcts_selection(node_visits, node_values, prior_probs, cpuct=1.5):
     # AlphaGo Master: Selection via PUCT (Predictor Upper Confidence Bound for Trees)
     # Score = Value + Confidence(Prior / (1 + Visits))
